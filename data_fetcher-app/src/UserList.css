@@ -1,0 +1,39 @@
+body {
+  background: #f2f4f8;
+  font-family: Arial, sans-serif;
+}
+
+.userlist-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.userlist-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.user-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.user-card:hover {
+  transform: scale(1.02);
+}
+
+.user-card p {
+  margin: 6px 0;
+  color: #444;
+}
+
+.user-card span {
+  font-weight: bold;
+  color: #007bff;
+}

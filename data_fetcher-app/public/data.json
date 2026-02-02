@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Adhitya",
+    "role": "Frontend Developer",
+    "age": 22
+  },
+  {
+    "id": 2,
+    "name": "Sri Ram",
+    "role": "Backend Developer",
+    "age": 23
+  },
+  {
+    "id": 3,
+    "name": "Priya",
+    "role": "UI Designer",
+    "age": 21
+  },
+    {
+        "id": 4,
+        "name": "Sneha",
+        "role": "Full Stack Developer",
+        "age": 24
+    }
+]
